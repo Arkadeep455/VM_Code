@@ -1,0 +1,226 @@
+{
+  "id": "5d987935-6e7a-403b-b6de-2160050aefd2",
+  "name": "FCTRAINEU920.Sandbox-Env",
+  "values": [
+    {
+      "type": "any",
+      "value": "https://fctraineu920.sandbox.api.fluentretail.com",
+      "key": "fluent.account.host"
+    },
+    {
+      "type": "any",
+      "value": "FCTRAINEU920",
+      "key": "fluent.account.client_id"
+    },
+    {
+      "type": "any",
+      "value": "fctraineu920_admin",
+      "key": "fluent.account.username"
+    },
+    {
+      "type": "any",
+      "value": "V0RTK6",
+      "key": "fluent.account.password"
+    },
+    {
+      "type": "any",
+      "value": "2c85ef59-9e48-43d2-b34e-3e90a12d75b9",
+      "key": "fluent.account.client_secret"
+    },
+    {
+      "type": "any",
+      "value": "1",
+      "key": "fluent.data.unique_suffix"
+    },
+    {
+      "type": "any",
+      "value": "false",
+      "key": "fluent.data.use_unique_suffix"
+    },
+    {
+      "type": "any",
+      "value": "false",
+      "key": "fluent.account.dirty"
+    },
+    {
+      "type": "any",
+      "value": "{{fluent.account.client_id}}.commonv2",
+      "key": "fluent.account.plugin.base.prefix"
+    },
+    {
+      "type": "any",
+      "value": "{{fluent.account.client_id}}.commongi",
+      "key": "fluent.account.plugin.gi.prefix"
+    },
+    {
+      "type": "any",
+      "value": "dmiexbcyMx5D4Q_XoVNbSXkZsbM",
+      "key": "fluent.account.token"
+    },
+    {
+      "type": "any",
+      "value": "2025-05-28T04:10:40.559Z",
+      "key": "fluent.account.token.expiry_time"
+    },
+    {
+      "type": "any",
+      "value": "fluent.account",
+      "key": "fluent.account.current.env_prefix"
+    },
+    {
+      "type": "any",
+      "value": "fctraineu920_admin",
+      "key": "fluent.account.current.user.username"
+    },
+    {
+      "type": "any",
+      "value": "V0RTK6",
+      "key": "fluent.account.current.user.password"
+    },
+    {
+      "type": "any",
+      "value": "dmiexbcyMx5D4Q_XoVNbSXkZsbM",
+      "key": "fluent.account.current.token"
+    },
+    {
+      "type": "any",
+      "value": "2025-05-28T04:10:40.559Z",
+      "key": "fluent.account.current.token.expiry_time"
+    },
+    {
+      "type": "any",
+      "value": true,
+      "key": "fluent.account.user.admin.graphql"
+    },
+    {
+      "type": "any",
+      "value": true,
+      "key": "fluent.account.user.admin.developer"
+    },
+    {
+      "type": "any",
+      "value": "rubix-plugin-common-gi",
+      "key": "fluent.account.plugin.last_artefact_id"
+    },
+    {
+      "type": "any",
+      "value": "2.0.0",
+      "key": "fluent.account.plugin.last_artefact_version"
+    },
+    {
+      "type": "any",
+      "value": "commongi",
+      "key": "fluent.account.plugin.last_plugin_name"
+    },
+    {
+      "type": "any",
+      "value": "FCTRAINEU920.commongi::2.0.0",
+      "key": "fluent.account.plugin.last_bundle_name"
+    },
+    {
+      "type": "any",
+      "value": "1.2.5",
+      "key": "fluent.account.plugin.fc-core-plugin.version"
+    },
+    {
+      "type": "any",
+      "value": "core",
+      "key": "fluent.account.plugin.fc-core-plugin.name"
+    },
+    {
+      "type": "any",
+      "value": "FCTRAINEU920.core::1.2.5",
+      "key": "fluent.account.plugin.fc-core-plugin.bundle_name"
+    },
+    {
+      "type": "any",
+      "value": "1.4.0",
+      "key": "fluent.account.plugin.fc-inventory-plugin.version"
+    },
+    {
+      "type": "any",
+      "value": "globalinventory",
+      "key": "fluent.account.plugin.fc-inventory-plugin.name"
+    },
+    {
+      "type": "any",
+      "value": "FCTRAINEU920.globalinventory::1.4.0",
+      "key": "fluent.account.plugin.fc-inventory-plugin.bundle_name"
+    },
+    {
+      "type": "any",
+      "value": "1.3.0",
+      "key": "fluent.account.plugin.fc-plugin-order.version"
+    },
+    {
+      "type": "any",
+      "value": "order",
+      "key": "fluent.account.plugin.fc-plugin-order.name"
+    },
+    {
+      "type": "any",
+      "value": "FCTRAINEU920.order::1.3.0",
+      "key": "fluent.account.plugin.fc-plugin-order.bundle_name"
+    },
+    {
+      "type": "any",
+      "value": "2.1.0",
+      "key": "fluent.account.plugin.fc-plugin-fulfilment.version"
+    },
+    {
+      "type": "any",
+      "value": "fulfilment",
+      "key": "fluent.account.plugin.fc-plugin-fulfilment.name"
+    },
+    {
+      "type": "any",
+      "value": "FCTRAINEU920.fulfilment::2.1.0",
+      "key": "fluent.account.plugin.fc-plugin-fulfilment.bundle_name"
+    },
+    {
+      "type": "any",
+      "value": "1.2.0",
+      "key": "fluent.account.plugin.fulfilment-options-plugin.version"
+    },
+    {
+      "type": "any",
+      "value": "fulfilmentoptions",
+      "key": "fluent.account.plugin.fulfilment-options-plugin.name"
+    },
+    {
+      "type": "any",
+      "value": "FCTRAINEU920.fulfilmentoptions::1.2.0",
+      "key": "fluent.account.plugin.fulfilment-options-plugin.bundle_name"
+    },
+    {
+      "type": "any",
+      "value": "2.0.0",
+      "key": "fluent.account.plugin.rubix-plugin-commonv2.version"
+    },
+    {
+      "type": "any",
+      "value": "commonv2",
+      "key": "fluent.account.plugin.rubix-plugin-commonv2.name"
+    },
+    {
+      "type": "any",
+      "value": "FCTRAINEU920.commonv2::2.0.0",
+      "key": "fluent.account.plugin.rubix-plugin-commonv2.bundle_name"
+    },
+    {
+      "type": "any",
+      "value": "2.0.0",
+      "key": "fluent.account.plugin.rubix-plugin-common-gi.version"
+    },
+    {
+      "type": "any",
+      "value": "commongi",
+      "key": "fluent.account.plugin.rubix-plugin-common-gi.name"
+    },
+    {
+      "type": "any",
+      "value": "FCTRAINEU920.commongi::2.0.0",
+      "key": "fluent.account.plugin.rubix-plugin-common-gi.bundle_name"
+    }
+  ]
+}
